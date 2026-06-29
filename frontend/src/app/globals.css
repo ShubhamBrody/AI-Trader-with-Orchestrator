@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0f0f1a;
+  --surface: #1e1e2e;
+  --surface-alt: #252536;
+  --border: #313145;
+  --text: #e2e2e8;
+  --text-dim: #8888a0;
+  --profit: #22c55e;
+  --loss: #ef4444;
+  --accent: #6366f1;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}

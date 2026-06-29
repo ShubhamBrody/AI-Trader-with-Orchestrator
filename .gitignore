@@ -1,0 +1,23 @@
+# AI Trader — .gitignore
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.token_cache
+backend/data/
+*.db
+
+# Node
+node_modules/
+.next/
+out/
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.log
+.pytest_cache/

@@ -1,0 +1,60 @@
+mode: live  # sandbox | live
+
+upstox:
+  api_key: ${UPSTOX_API_KEY}
+  api_secret: ${UPSTOX_API_SECRET}
+  redirect_uri: ${UPSTOX_REDIRECT_URI}
+
+trading:
+  capital: 100000
+  max_positions: 5
+  max_per_trade_pct: 20
+  daily_loss_limit_pct: 2.0
+  per_trade_sl_pct: 1.0
+  per_trade_target_pct: 2.0
+  intraday_squareoff_time: "15:15"
+  cooldown_after_losses_min: 3
+  prefer_limit_orders: true
+
+fno:
+  enabled: false
+  max_lots: 1
+  preferred_expiry: weekly
+
+scout:
+  num_stocks: 5
+  scan_time: "08:30"
+  sectors:
+    - NIFTY50
+    - BANKNIFTY
+
+risk:
+  initial_confidence_threshold: 0.7
+  min_risk_reward: 1.5
+  charge_awareness: true
+  max_drawdown_pct: 5.0
+  cooldown_consecutive_losses: 3
+
+analyst:
+  candle_interval_sec: 60
+  llm_analysis_interval_sec: 300
+  indicators:
+    - RSI
+    - MACD
+    - VWAP
+    - EMA
+    - BOLLINGER
+    - SUPERTREND
+
+llm:
+  ollama_model: qwen3:8b
+  ollama_host: http://localhost:11434
+  github_model: gpt-4o-mini
+  github_token: ${GITHUB_TOKEN}
+
+redis:
+  url: redis://localhost:6379/0
+
+logging:
+  level: INFO
+  format: json
